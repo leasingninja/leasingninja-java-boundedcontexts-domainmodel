@@ -35,7 +35,7 @@
 		<junit.version>6.1.2</junit.version>
 		<assertj.version>3.27.7</assertj.version>
 		<mockito.version>5.25.0</mockito.version>
-		<archunit.version>1.4.2</archunit.version>
+		<archunit.version>1.5.1</archunit.version>
 	</properties>
 
 	<modules>
