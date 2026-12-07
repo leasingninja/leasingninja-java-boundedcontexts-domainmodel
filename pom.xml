@@ -24,7 +24,7 @@
 		<!-- Libraries -->
 		<jspecify.version>1.0.1</jspecify.version>
 		<errorprone.version>2.53.0</errorprone.version>
-        <jmolecules.version>2.0.1</jmolecules.version>
+        <jmolecules.version>2.1.0</jmolecules.version>
         <jmolecules-integrations.version>1.6.0</jmolecules-integrations.version>
 		<dddbits.version>0.0.1</dddbits.version>
 		<spring.boot.version>4.2.0</spring.boot.version>
