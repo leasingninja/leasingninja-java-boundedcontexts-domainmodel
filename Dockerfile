@@ -7,7 +7,7 @@ COPY .mvn/ .mvn
 COPY mvnw pom.xml ./
 
 COPY leasingninja-sales ./leasingninja-sales
-COPY leasingninja-riskmanagement ./leasingninja-riskmanagement
+COPY leasingninja-riskassessment ./leasingninja-riskassessment
 COPY leasingninja-webapp ./leasingninja-webapp
 
 RUN ./mvnw install -Dmaven.test.skip=true

@@ -41,7 +41,7 @@
 	<modules>
 		<!-- <module>leasingninja-sharedkernel</module> -->
 		<module>leasingninja-sales</module>
-		<module>leasingninja-riskmanagement</module>
+		<module>leasingninja-riskassessment</module>
 		<module>leasingninja-webapp</module>
 	</modules>
 

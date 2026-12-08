@@ -20,7 +20,7 @@ module io.leasingninja.sales {
     // Domain Layer
     requires org.jmolecules.ddd;
     requires org.jmolecules.event;
-    requires io.leasingninja.riskmanagement;
+    requires io.leasingninja.riskassessment;
 
     // Application Layer
     requires spring.beans;

@@ -12,7 +12,7 @@ import org.mockito.InjectMocks;
 import org.mockito.Mock;
 import org.mockito.junit.jupiter.MockitoExtension;
 
-import io.leasingninja.riskmanagement.application.InboxApplicationService;
+import io.leasingninja.riskassessment.application.InboxApplicationService;
 import io.leasingninja.sales.application.SignContract;
 import io.leasingninja.sales.domain.Amount;
 import io.leasingninja.sales.domain.Car;

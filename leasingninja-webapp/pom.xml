@@ -42,7 +42,7 @@
 		</dependency>
 		<dependency>
 			<groupId>io.leasingninja</groupId>
-			<artifactId>leasingninja-riskmanagement</artifactId>
+			<artifactId>leasingninja-riskassessment</artifactId>
 			<version>0.0.1-SNAPSHOT</version>
 		</dependency>
 	</dependencies>
